@@ -56,6 +56,10 @@
     {
       "name": "API de gestão de pessoas e livros",
       "url": "https://github.com/joaocrvalho/rest-with-springboot-and-java"
+    },
+    {
+      "name": "Sistema de biblioteca em Angular e TypeScript",
+      "url": "https://github.com/joaocrvalho/AC2-Angular"
     }
   ],
   "professionalExperience": [
