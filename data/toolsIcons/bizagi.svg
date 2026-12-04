@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="464" height="315" viewBox="0 0 464 315"
+     role="img" aria-labelledby="title">
+  <title id="title">Símbolo do Bizagi Studio</title>
+  <path fill="#00CB57"
+        d="M116 26
+           Q119 25 124 28
+           L229 86
+           L147 136
+           L120 122
+           Q116 120 116 114
+           Z"/>
+  <path fill="#00A345"
+        d="M245 98
+           L245 194
+           Q245 198 241 201
+           L87 286
+           Q81 290 81 283
+           L81 198
+           Q81 193 86 190
+           Z"/>
+</svg>
